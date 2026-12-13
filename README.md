@@ -76,4 +76,29 @@ Python Strings Variables, Strings Slicing f-strings, Type Conversion.
 This part of my Python Learning and development portfolio.
 
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Bill Splitter
+
+A python workshop completed as part of my freeCodeCamp studies.
+
+## About
+
+This program calculates a restaurant bill, adds a 25% tip, and divides the total equally between four friends.
+
+## Skills Practised
+
+- Python arithmetic
+- Variables
+- Percentage calculations
+- round()
+- f-strings
+- Decimal formatting
+
+## Author
+
+Cesar Gudino
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
