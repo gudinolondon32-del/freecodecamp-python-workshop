@@ -102,4 +102,27 @@ This program calculates a restaurant bill, adds a 25% tip, and divides the total
 Cesar Gudino
 
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Movie Ticket Booking
+
+A Python workshop completed as part of my FreeCodeCamp studies.
+
+## About
+
+This program uses conditional logic to check ticket eligibility, discounts, extra charges and seat-specific service charges.
+
+##skills Practised
+- 'if', 'elif' and 'else'
+- Comparison operators
+- Logical opertors ('and', 'or')
+- Boolean Values
+- Nested conditions
+- f-strings
+
+## Author
+
+Cesar Gudino
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
