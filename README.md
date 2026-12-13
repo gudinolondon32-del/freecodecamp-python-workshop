@@ -1,11 +1,11 @@
 # freecodecamp-python-workshop
 Python workshop completed while studing the freeCodeCamp Python curriculum.
 
-REPORT CARD pRINTER
+# REPORT CARD PRINTER
 
 This python workshop was to practise fundamental Python concepts by creating variables with different data types and checking their types.
 
-Concepts Practised
+## Concepts Practised
 - Variables
 - Strings(str)
 - Integers(int)
@@ -15,7 +15,7 @@ Concepts Practised
 - using isinstance () to check data types
 - Using print() to display results
 
-EXAMPLE
+## Example
 name = 'Alice'
 print(name, type(name))
 
@@ -25,14 +25,15 @@ print(is_student, type(is_student))
 age = 20
 print(age, type(age))
 
-# WHAT I LEARNED
+## What I Learned
 
 Through this workshop, I practised assigning values to variables and working with some of Python's  fundamental data types. I also learned how type () and isinstance() can be used to inspect and verify data types.
 
-#SKILLS
+#
+## Skills
 Python Variables Types type() isisnatance()
 
-#AUTOR
+## Autor
 Cesar Gudino
 
 
@@ -45,15 +46,15 @@ print(isinstance(score, float))
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-Employee Profile Generator
+# Employee Profile Generator
 
 This Python workshop was completed as part of my freeCodeCamp python learning journey.
 
-# About the Workshop
+## About the Workshop
 
 The employee profile Generator demostrates how Python can be used to create  and format employee information using strings, variables and basic data manipulation
 
-# Concept Practised 
+## Concept Practised 
 
 - Creating and combining strings
 - String concatenation using +
@@ -65,18 +66,18 @@ The employee profile Generator demostrates how Python can be used to create  and
 - Working with variables and different data type
 
 
-# What I Learned
+## What I Learned
 
 Through this workshop, I developed a better understanding of how strings can be conbined, formatted and sliced in Python. I also practised converting numerical values in strings and using f-strings to produce clear, structured output.
 
-# Skills
+## Skills
 
 Python Strings Variables, Strings Slicing f-strings, Type Conversion.
 
 This part of my Python Learning and development portfolio.
 
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 # Bill Splitter
