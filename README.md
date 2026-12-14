@@ -124,5 +124,31 @@ This program uses conditional logic to check ticket eligibility, discounts, extr
 
 Cesar Gudino
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Kitchen Inventory Tracker
+
+A Pyhton workshop completed as part of my freeCodeCamp studies.
+
+## About 
+
+This program manages basic kitchen stock and uses functions to check and update the number of available ingredents.
+
+## Skills Practised
+
+- Python functions
+- Parameters and arguments
+- return staments
+- Conditional logic
+- Updating variables
+- Boolean comparisions
+- f-strings
+
+## Author
+
+Cesar Gudino
+
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
