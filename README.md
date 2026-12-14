@@ -202,4 +202,30 @@ Cesar Gudino
 
 Cesar Gudino
 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Medical Data Validator
+
+A Python workshop completed as part of my freeCodeCamp studies.
+
+
+## About
+
+This program validates medical records by checking their structure, data types and required formats.
+
+## Skills Practised
+
+- Dictionaries and lists
+- Data Validation
+- Regular expressions
+- 'isinstance()'
+- Sets and 'enumerate()'
+- List comprehensions
+- Functions and conditional logic
+
+## Author
+
+Cesar Gudino
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
