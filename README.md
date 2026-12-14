@@ -178,7 +178,7 @@ Cesar Gudino
 
 
 
-# pin Extractor
+# Pin Extractor
 
  APython workshop completed as part of my freecodeCamp studies.
 
