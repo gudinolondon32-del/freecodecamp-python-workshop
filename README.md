@@ -176,4 +176,30 @@ Cesar Gudino
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
+
+# pin Extractor
+
+ APython workshop completed as part of my freecodeCamp studies.
+
+ ## About
+
+ This program extracts secret PIN codes from poems by analysing words and their lenghts
+
+ ## Skills Practised
+
+ - Lists
+ - 'for' loops
+ - Nested loops
+ - 'enumerate()'
+ - 'split()'
+ - String manipulation
+ - Conditional logic
+ -  Functions and return values
+
+
+## Author
+
+Cesar Gudino
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
