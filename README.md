@@ -150,5 +150,30 @@ This program manages basic kitchen stock and uses functions to check and update 
 Cesar Gudino
 
 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Caesar Cipher
+
+A Python workshop completed as part of my freeCodeCamp studies.
+
+## About 
+
+This program encrypts and descrypts text using the Caesar Cipher technique with a configurable shift value.
+
+## Skills Practised
+
+- Python functions
+- Input validation
+- String manipulation
+- String slicing
+- 'str.maketrans()'
+- 'translate()'
+- Boolean logic
+
+## Author
+
+Cesar Gudino
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
