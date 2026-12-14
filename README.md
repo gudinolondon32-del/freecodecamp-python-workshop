@@ -252,6 +252,32 @@ This program uses a Python class to create musical instrument objects and displa
 
 Cesar Gudino
 
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Email Simulator
+
+A Python workshop as part of my freeCodeCampo studies
+
+## About
+
+This program simulates a basic email system where users can send, receive, read and delete emails.
+
+## Skills Practised
+
+- Object-oriented programming
+- Multiples classes and objects
+- Methods and attributes
+- Lists and 'enumerate()'
+- 'Datetime'
+- '___str__()'
+- Conditional logic
+
+
+# Author
+
+Cesar Gudino
+
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
