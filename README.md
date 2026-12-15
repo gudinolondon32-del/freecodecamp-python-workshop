@@ -332,6 +332,28 @@ Cesar Gudino
 
 ----------------------------------------------------------------------------------------------------
 
+# Discount Strategy Engine
+
+A Python workshop completed as part of my freeCodeCamp studies.
+
+## About 
+This program calculates the best available product price by applying diffferent discount strategies.
+
+## Skills Practised
+
+- Object-oriented programming
+- Abstract classes
+- Inheritance
+- Polymorphism
+- Strategy Design Pattern
+- Conditional logic
+- List operation
+
+## Author
+
+Cesar Gudino
+
+
 
 
 
