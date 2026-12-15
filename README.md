@@ -279,5 +279,31 @@ This program simulates a basic email system where users can send, receive, read 
 Cesar Gudino
 
 
+----------------------------------------------------------------------------------------------------
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+#  Employee Salary Tracker
+
+A Python workshop completed as part of my freeCodeCamp studies.
+
+## About
+
+This program manages employee salary levels and validates salary changes using object-oriented programming
+
+## Skills Practised
+
+- Classes and objects
+- Encapsulation
+- '@property' decorators
+- Gatters and Setters
+- Data Validation
+- Exception handing
+- '__str__()' and __repr__()
+
+# Athor
+Cesar Gudino
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
