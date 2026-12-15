@@ -353,6 +353,29 @@ This program calculates the best available product price by applying diffferent 
 
 Cesar Gudino
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Linked List
+
+A Python workshop completed as part of my freeCodeCamp studies.
+
+## About
+
+This program implement a singly linked list using python classes, allowing elements to be added and removed dynamically.
+
+## Skills Practised
+
+- Data structures
+- Linked lists
+- Classes and objects
+- Nested classes
+- Nodes and references
+- While loops
+- Conditional logic
+
+## Author
+Cesar Gudino
 
 
 
