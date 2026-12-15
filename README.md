@@ -304,6 +304,39 @@ This program manages employee salary levels and validates salary changes using o
 Cesar Gudino
 
 
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Media Catalogue
+
+A Python workshop completed  as part of my freeCodeCamp studies.
+
+## About
+
+This program manages a catalogue of movies and TV series using object-oriented programming.
+
+## Skills Practised
+
+- Classes and Objects
+- Inheritance
+- 'super()'
+- Method overriding
+- Custom exceptions
+- Data  validations
+- List comprehensions
+- Exception handing
+
+## Author
+
+Cesar Gudino
+
+----------------------------------------------------------------------------------------------------
+
+
+
+
+
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
